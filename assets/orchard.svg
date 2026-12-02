@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 140" width="680" height="140" role="img">
-  <title>Commit orchard — Sprout. NOVEMBER 2026.</title>
+  <title>Commit orchard — Seed. DECEMBER 2026.</title>
   <rect x="2" y="2" width="676" height="136" rx="2" fill="#fffdf0" stroke="#19191d" stroke-width="4"/>
   <path d="M4 4h188v132H4z" fill="#19191d"/>
-  <g transform="translate(82 85)"><rect x="24" y="0" width="6" height="6" fill="#94d578"/><rect x="30" y="0" width="6" height="6" fill="#48ad73"/><rect x="0" y="6" width="6" height="6" fill="#48ad73"/><rect x="6" y="6" width="6" height="6" fill="#48ad73"/><rect x="18" y="6" width="6" height="6" fill="#94d578"/><rect x="24" y="6" width="6" height="6" fill="#94d578"/><rect x="6" y="12" width="6" height="6" fill="#48ad73"/><rect x="12" y="12" width="6" height="6" fill="#48ad73"/><rect x="18" y="12" width="6" height="6" fill="#926147"/><rect x="18" y="18" width="6" height="6" fill="#926147"/></g>
+  <g transform="translate(94 97)"><rect x="0" y="0" width="6" height="6" fill="#48ad73"/><rect x="6" y="0" width="6" height="6" fill="#48ad73"/><rect x="0" y="6" width="6" height="6" fill="#926147"/><rect x="6" y="6" width="6" height="6" fill="#926147"/></g>
   <path d="M43 109h112v4H43z" fill="#a6ddbc"/>
   <g fill="#19191d" font-family="monospace">
     <text x="216" y="35" font-size="16">COMMIT ORCHARD</text>
-    <text x="216" y="82" font-family="sans-serif" font-weight="bold" font-size="42">Sprout</text>
-    <text x="216" y="116" font-size="15">NOVEMBER 2026</text>
+    <text x="216" y="82" font-family="sans-serif" font-weight="bold" font-size="42">Seed</text>
+    <text x="216" y="116" font-size="15">DECEMBER 2026</text>
   </g>
 </svg>
